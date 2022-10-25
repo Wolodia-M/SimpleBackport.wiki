@@ -11,3 +11,5 @@
 ### alpha-0.0.5
 * Added side hanging sign custom render
 * Added proper textures
+### alpha-0.0.6 (Not publicly available)
+* Added spruce hanging sign item
