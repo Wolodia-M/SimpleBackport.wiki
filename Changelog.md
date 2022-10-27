@@ -8,3 +8,5 @@
 * Added side hanging sign custom render
 * Added proper textures for signs
 * Added English and Ukrainian translations
+### alpha-0.1-b7 (Not publicly available)
+* Changed version numbering to [build_type]-[version_major].[version_minor]-b[build]
