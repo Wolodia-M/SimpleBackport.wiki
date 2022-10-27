@@ -6,7 +6,9 @@
 * Added sign tile entity
 * Added down hanging sign custom render
 * Added side hanging sign custom render
-* Added proper textures for signs
+* Added oak hanging sign
 * Added English and Ukrainian translations
-### alpha-0.1-b7 (Not publicly available)
+### alpha-0.1-b11
 * Changed version numbering to [build_type]-[version_major].[version_minor]-b[build]
+* Added spruce hanging sign
+* Added birch hanging sign
