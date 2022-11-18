@@ -12,3 +12,8 @@
 * Changed version numbering to [build_type]-[version_major].[version_minor]-b[build]
 * Added spruce hanging sign
 * Added birch hanging sign
+### beta-0.6
+* Added al hanging signs
+### release-1.0-b2
+* Added chain
+* Added crafts
