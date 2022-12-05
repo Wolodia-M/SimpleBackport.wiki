@@ -12,8 +12,14 @@
 * Changed version numbering to [build_type]-[version_major].[version_minor]-b[build]
 * Added spruce hanging sign
 * Added birch hanging sign
+## Betas
 ### beta-0.6
 * Added al hanging signs
+## Releases
 ### release-1.0-b2
 * Added chain
 * Added crafts
+### release-2.0-b5
+* Added proxyes
+* Added /locatebiome
+* Added biome finder worker
